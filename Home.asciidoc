@@ -1,1 +1,14 @@
-Lightweight markup rule: +*..*+ denotes bold. 
+
+= Tips & tricks
+:toc:
+
+Lightweight markup rule: `*` denotes bold. 
+
+== firewalld
+
+Port-forward based on dst ip:
+----
+firewall-cmd --add-rich-rule='rule family="ipv4" destination address="1.1.1.1" 
+   forward-port port="11" protocol="tcp" 
+   to-addr="2.2.2.2" to-port="22"'
+----
