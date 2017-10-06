@@ -1,0 +1,1 @@
+Lightweight markup rule: +*..*+ denotes bold. 
