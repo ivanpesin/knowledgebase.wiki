@@ -12,3 +12,8 @@ firewall-cmd --add-rich-rule='rule family="ipv4" destination address="1.1.1.1"
    forward-port port="11" protocol="tcp" 
    to-addr="2.2.2.2" to-port="22"'
 ----
+
+== libvirtd
+
+To allow incoming port-fw connections setup hooks (for example `/etc/libvirtd/hooks/network`)
+- https://wiki.libvirt.org/page/Networking#Forwarding_Incoming_Connections
