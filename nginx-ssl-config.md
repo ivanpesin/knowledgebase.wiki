@@ -19,3 +19,5 @@ config
         ssl_certificate_key  /etc/pki/tls/private/priv.key;
         include /etc/nginx/conf.d/ssl.snippet;
 ```
+
+https://raymii.org/s/tutorials/Strong_SSL_Security_On_nginx.html
