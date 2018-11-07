@@ -2,6 +2,7 @@
 
 ```
 #       openssl dhparam -out dhparam.pem 4096
+# quick: openssl dhparam -rand /dev/urandom -dsaparam -out dhparam.pem 2048
         ssl_dhparam /etc/ssl/certs/dhparams.pem;
         ssl_prefer_server_ciphers on;
         ssl_session_timeout  5m;
