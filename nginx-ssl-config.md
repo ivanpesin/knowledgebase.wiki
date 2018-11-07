@@ -20,4 +20,6 @@ config
         include /etc/nginx/conf.d/ssl.snippet;
 ```
 
+testing SSL: testssl.sh
+
 https://raymii.org/s/tutorials/Strong_SSL_Security_On_nginx.html
